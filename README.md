@@ -88,6 +88,7 @@ And, we also provide clients with several software development services related 
 
 ### 9. Palm Recognition
 - [Palmprint Recognition - Android](https://github.com/kby-ai/PalmRecognition-Android)
+- [Palmprint Recognition - iOS](https://github.com/kby-ai/Palmprint-Recognition-iOS)
 - [Palmprint Recognition - Linux](https://github.com/kby-ai/Palmprint-Recognition-Linux)
 - [Palmvein Recognition - Linux](https://github.com/kby-ai/Palmvein-Recognition-Docker)
 
